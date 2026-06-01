@@ -16,7 +16,7 @@ from telegram.ext import (
 )
 
 # ========== ᴄᴏɴꜰɪɢ ==========
-BOT_TOKEN = "8661647764:AAEb2KNTUkGvXBFJXlVjNaHAoE8dplR0yBs"          # ʏᴏᴜʀ ʙᴏᴛ ᴛᴏᴋᴇɴ ꜰʀᴏᴍ @ʙᴏᴛꜰᴀᴛʜᴇʀ
+BOT_TOKEN = "blablabla"          # ʏᴏᴜʀ ʙᴏᴛ ᴛᴏᴋᴇɴ ꜰʀᴏᴍ @ʙᴏᴛꜰᴀᴛʜᴇʀ
 OWNER_ID = 7728424218                      # @ʏᴏʀɪᴄʜɪɪᴘʀɪᴍᴇ
 REQUIRED_CHANNEL = "@YoriFederation"       # ᴄʜᴀɴɴᴇʟ ᴛᴏ ꜰᴏʀᴄᴇ ᴊᴏɪɴ
 CHANNEL_URL = "https://t.me/YoriFederation"
